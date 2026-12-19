@@ -61,7 +61,7 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
    - Produto 1 → `https://aurina.com.br/historia/obrigado/`
    - Combo e Produto 3 → `https://aurina.com.br/historia/obrigado/?combo=1`
 5. **Colocar os links no site**, depois commit e push:
-   - `site-aurina/historia/index.html`: `const LINK_LIVRO = "https://pay.cakto.com.br/5bmioys_1504123";` e `const LINK_COMBO = "<link do combo>";`
+   - `site-aurina/historia/index.html`: `LINK_LIVRO` **já está colocado e enviado** (commit `7fa6c4e`). Falta `const LINK_COMBO = "<link do combo>";`
    - `site-aurina/historia/obrigado/index.html`: `const LINK_VOLUME2 = "<link do produto 3>";`
 6. **Publicar o site** no aurina.com.br (pelo outro computador, conforme o README) e testar a compra no celular.
 7. **Anúncio novo com o Google Flow** (pedido mais recente do David): usar as fotos dele (`fontes/foto-original.jpg`, `03-foto/foto-com-o-livro.jpg`, capas) para gerar um anúncio forte, talvez um vídeo curto. O Flow fica em labs.google/flow e precisa que **ele mesmo** entre na conta Google; pode exigir plano pago, então pergunte antes de assinar qualquer coisa. Use os textos de `04-anuncios/textos-dos-anuncios.md`. Não use imagem de antes e depois nem frase de cura.
@@ -75,6 +75,9 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
 - Nunca digite senha, CPF ou dados de banco por ele.
 
 ## 6. Dicas técnicas
+
+- **Chrome nesta extensão do VS Code:** o Claude in Chrome não liga sozinho em toda conversa. O David liga digitando `/`, escolhendo **Claude in Chrome** e ativando (vale para as próximas conversas), ou escrevendo `@browser` na mensagem (vale só para aquela conversa).
+- **Voz:** ligada em 19/12/2026 em `~/.claude/settings.json` (`voiceEnabled`, `voice.enabled`, modo `tap`, `language: portuguese`). O botão do microfone fica na caixa de mensagem; se não aparecer, recarregar a janela do VS Code (Ctrl+Shift+P → "Reload Window").
 
 - **Cakto:** a descrição do produto precisa de no mínimo 100 caracteres. Ao enviar imagem abre uma janela "Editar Imagem"; é preciso clicar em **Salvar** nela e depois no Salvar do painel. Para enviar arquivo use a ferramenta de upload no `file-input` escondido, sem clicar no botão (clicar abre a janela do Windows).
 - **Python:** o venv que usei ficava na pasta temporária da sessão e pode ter sido apagado. Para recriar: `python -m venv venv` e `pip install pillow numpy opencv-python-headless pypdfium2`.
