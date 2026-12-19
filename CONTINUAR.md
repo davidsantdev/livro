@@ -24,6 +24,7 @@ Pasta principal neste computador: `C:\Users\Usuario\Documents\velho\`
 | Capas (Jesus com a mão ferida, barco, retrato redondo do David) | `02-capa/capa-frente.*`, `02-capa/capa-volume2.*` |
 | Foto do David segurando o livro novo | `03-foto/foto-com-o-livro.jpg` |
 | 4 anúncios prontos + textos e cuidados com o Facebook | `04-anuncios/` |
+| Vídeo do anúncio para Reels e Stories (vertical, 15 s, legendas e louvor) | `05-video/anuncio-reels-1080x1920.mp4` |
 | Imagens e textos para cadastro na Cakto | `06-cakto/` (`cadastro-produtos.md` tem tudo) |
 | Fontes (HTML dos livros, scripts Python das capas e da foto) | `fontes/` |
 | Site de vendas (repositório git) | `site-aurina/` |
@@ -70,8 +71,14 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
 Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo criado, order bump, páginas de obrigado e os três links no site (commit `241d6cb`, já no GitHub).
 
 6. **Publicar o site** no aurina.com.br (pelo outro computador, conforme o README) e testar a compra no celular.
-7. **Anúncio novo com o Google Flow** (pedido mais recente do David): usar as fotos dele (`fontes/foto-original.jpg`, `03-foto/foto-com-o-livro.jpg`, capas) para gerar um anúncio forte, talvez um vídeo curto. O Flow fica em labs.google/flow e precisa que **ele mesmo** entre na conta Google; pode exigir plano pago, então pergunte antes de assinar qualquer coisa. Use os textos de `04-anuncios/textos-dos-anuncios.md`. Não use imagem de antes e depois nem frase de cura.
-8. **Facebook/Meta**: pixel na página (opcional) e subir os anúncios. Quem cria e paga a campanha é o David.
+7. **Anúncio em vídeo: FEITO em 19/12/2026.** Arquivo final: `05-video/anuncio-reels-1080x1920.mp4` (1080x1920, 30 qps, 15 s, H.264 + AAC, volume -16 LUFS).
+   - Cenas: barco na tempestade que se acalma com a luz (Flow) → David sorrindo com o livro (Flow) → capa com "Livro digital · R$ 29,99" e "Toque em Saiba mais".
+   - Legendas no estilo do Instagram (caixa branca, letra preta; "Deus" e "75 anos" em dourado). Textos tirados de `04-anuncios/textos-dos-anuncios.md`.
+   - Música: louvor instrumental **original**, gerado por `fontes/gerar_louvor.py` (piano e fundo suave em Ré maior). Sem direito autoral de terceiros.
+   - Para refazer: `python fontes/montar_anuncio.py <pasta-temporária>` (precisa de ffmpeg, numpy, scipy e Pillow; textos e tempos das legendas ficam no topo do script).
+   - Clipes do Flow em `05-video/tempestade.mp4` e `05-video/david-livro.mp4`. Projeto no Flow: https://flow.google.com/project/5e9ae942-1773-4b6b-a272-a021d6981a9c (gastou 24 créditos grátis; baixar em 720p é grátis, 1080p pede plano).
+   - O Flow Music deu erro e pede conta nova; não foi usado.
+8. **Facebook/Meta**: pixel na página (opcional) e subir os anúncios. Para Reels e Stories use o vídeo acima com o Texto 1 e o botão "Saiba mais". Quem cria e paga a campanha é o David.
 
 ## 5. O que só o David pode fazer
 
