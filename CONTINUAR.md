@@ -48,21 +48,27 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
 - Área de membros (Cakto Members): seção "Seu livro" com o ebook "Deus na Tempestade" (PDF enviado, download permitido, liberação imediata), título e mensagem de boas-vindas.
 - Página de vendas cadastrada: https://aurina.com.br/historia/
 
-**Produto 3: Ninguém Atravessa Sozinho (volume 2) (EM ANDAMENTO)**
-- Já preenchido: nome, descrição, imagem, preço R$ 15,91, vitalício. Parou na passagem da etapa 2 (Modelo de Pagamento) para a 3 (Configurações). A Cakto salva o progresso sozinha.
-- Abra em Produtos e confira se ele já existe antes de criar outro, para não duplicar.
+- Order bump no checkout: oferece o Produto 3 por R$ 15,91, com a imagem da capa (feito em 19/12/2026).
+- Página de obrigado (Ofertas → Upsell e Downsell): `https://aurina.com.br/historia/obrigado/`.
+
+**Produto 3: Ninguém Atravessa Sozinho (volume 2) (PRONTO)**
+- ID `86a09ebc-9132-4abe-b7b1-303983fefa2e`, ativo, R$ 15,91, vitalício, entrega por Cakto Members.
+- Link do checkout: **https://pay.cakto.com.br/7jspuqj_1504153**
+- Área de membros: seção "Seu livro" com o ebook (PDF de 24 páginas, download permitido, liberação imediata).
+- Página de obrigado: `https://aurina.com.br/historia/obrigado/?combo=1`.
+
+**Produto 2: Combo (PRONTO)**
+- ID `92ac8b50-2b82-4bc9-a26a-15649a6e950d`, ativo, R$ 45,90, até 11x, entrega por Cakto Members.
+- Link do checkout: **https://pay.cakto.com.br/prcpbrk_1504585**
+- Área de membros: título "Seus dois livros", seção "Seus livros" com os dois ebooks (PDFs, download permitido, liberação imediata).
+- Página de obrigado: `https://aurina.com.br/historia/obrigado/?combo=1`.
+
+**Rascunho sobrando:** existe um "Combo..." com status **Aguardando configuração** (R$ 29,99), criado numa sessão anterior. Não está à venda. Só apague se o David autorizar.
 
 ## 4. O que falta fazer, em ordem
 
-1. **Terminar o Produto 3** (volume 2): etapa 3, entrega por Cakto Members; na área de membros, "Adicionar nova seção" → Conteúdo → Ebook → enviar `01-livro/Ninguem-Atravessa-Sozinho.pdf`, capa `02-capa/capa-volume2.jpg`, permitir download.
-2. **Criar o Produto 2, o Combo** (R$ 45,90): nome, descrição e imagem em `06-cakto/cadastro-produtos.md`; imagem `06-cakto/produto-combo.jpg`. Na área de membros, colocar **os dois PDFs** (dois ebooks).
-3. **Order bump** no checkout do Produto 1, oferecendo o Produto 3 por R$ 15,91. O texto está em `cadastro-produtos.md`.
-4. **Página de obrigado** (se a Cakto tiver redirecionamento após a compra):
-   - Produto 1 → `https://aurina.com.br/historia/obrigado/`
-   - Combo e Produto 3 → `https://aurina.com.br/historia/obrigado/?combo=1`
-5. **Colocar os links no site**, depois commit e push:
-   - `site-aurina/historia/index.html`: `LINK_LIVRO` **já está colocado e enviado** (commit `7fa6c4e`). Falta `const LINK_COMBO = "<link do combo>";`
-   - `site-aurina/historia/obrigado/index.html`: `const LINK_VOLUME2 = "<link do produto 3>";`
+Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo criado, order bump, páginas de obrigado e os três links no site (commit `241d6cb`, já no GitHub).
+
 6. **Publicar o site** no aurina.com.br (pelo outro computador, conforme o README) e testar a compra no celular.
 7. **Anúncio novo com o Google Flow** (pedido mais recente do David): usar as fotos dele (`fontes/foto-original.jpg`, `03-foto/foto-com-o-livro.jpg`, capas) para gerar um anúncio forte, talvez um vídeo curto. O Flow fica em labs.google/flow e precisa que **ele mesmo** entre na conta Google; pode exigir plano pago, então pergunte antes de assinar qualquer coisa. Use os textos de `04-anuncios/textos-dos-anuncios.md`. Não use imagem de antes e depois nem frase de cura.
 8. **Facebook/Meta**: pixel na página (opcional) e subir os anúncios. Quem cria e paga a campanha é o David.
