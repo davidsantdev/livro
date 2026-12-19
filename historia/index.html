@@ -94,6 +94,24 @@
   .caixa li::before { content:"✓"; position:absolute; left:0; color:#3c8a4a; font-weight:bold; }
   .garantia { font-size:15px; color:var(--suave); margin-top:18px; }
 
+  /* volume 2 */
+  .volume2 .wrap { display:grid; grid-template-columns:.8fr 1.2fr; gap:52px; align-items:center; }
+  .volume2 img { max-width:340px; margin:0 auto; border-radius:4px; box-shadow:0 24px 50px rgba(0,0,0,.35); }
+  .volume2 ul { list-style:none; margin:16px 0 18px; }
+  .volume2 li { padding:5px 0 5px 30px; position:relative; }
+  .volume2 li::before { content:"✦"; position:absolute; left:0; color:var(--ouro2); }
+  .planos { display:grid; grid-template-columns:1fr 1fr; gap:26px; max-width:980px; margin:0 auto; align-items:stretch; }
+  .plano { max-width:none; margin:0; display:flex; flex-direction:column; align-items:center; position:relative; }
+  .plano h3 { font-weight:normal; font-size:24px; line-height:1.25; margin:6px 0 4px; min-height:2.5em; }
+  .plano ul { flex:1; }
+  .destaque { border-width:3px; box-shadow:0 22px 54px rgba(201,150,63,.28); }
+  .selo { position:absolute; top:-16px; left:50%; transform:translateX(-50%); background:var(--noite); color:var(--ouro); font-family:'Segoe UI', system-ui, Arial, sans-serif; font-size:14px; letter-spacing:.15em; text-transform:uppercase; padding:6px 16px; border-radius:999px; white-space:nowrap; }
+  .capas { display:flex; justify-content:center; margin-bottom:18px; }
+  .capas img { width:118px; border-radius:3px; box-shadow:0 10px 24px rgba(0,0,0,.25); }
+  .capas img + img { margin-left:-26px; margin-top:14px; }
+  .btn-sec { background:#fff; border:2px solid var(--ouro2); box-shadow:none; }
+  .nota-oferta { text-align:center; color:var(--suave); font-size:15px; margin-top:24px; }
+
   /* perguntas */
   .faq details { background:#fff; border-radius:12px; padding:18px 22px; margin-bottom:12px; border:1px solid #efe6d3; }
   .faq summary { cursor:pointer; font-weight:bold; }
@@ -121,6 +139,8 @@
     .trecho .pagina { padding:30px 24px; }
     .hoje blockquote { font-size:23px; }
     .autor .wrap { text-align:center; } .autor img { margin:0 auto; }
+    .volume2 .wrap { grid-template-columns:1fr; gap:30px; } .volume2 img { max-width:240px; }
+    .planos { grid-template-columns:1fr; gap:34px; } .destaque { order:-1; } .plano h3 { min-height:0; }
   }
   @media (min-width:821px) { .barra { display:none; } body { padding-bottom:0; } }
 </style>
@@ -133,7 +153,7 @@
       <div class="kicker">Uma história real de fé e superação</div>
       <h1>Deus na<b>Tempestade</b></h1>
       <p class="sub">Aos 75 anos, eu conto como a fé, a igreja e a Palavra de Deus me sustentaram na luta contra o câncer.</p>
-      <p class="preco-topo sans">Livro digital por <strong>R$ 29,99</strong></p>
+      <p class="preco-topo sans">Livro digital a partir de <strong>R$ 29,99</strong></p>
       <a class="btn comprar" href="#oferta">Quero o meu livro</a>
       <p class="mini sans">Pix ou cartão · Você recebe na hora, no seu e-mail</p>
     </div>
@@ -222,23 +242,57 @@
   </div>
 </section>
 
+<section class="volume2" style="background:#fff">
+  <div class="wrap">
+    <img src="img/capa-volume2.jpg" width="800" height="1200" loading="lazy" alt="Capa do livro Ninguém Atravessa Sozinho, volume 2: Jesus no barco com os discípulos.">
+    <div>
+      <div class="kicker" style="color:var(--ouro2)">Volume 2</div>
+      <h2 style="margin:8px 0 14px">Ninguém Atravessa Sozinho</h2>
+      <p>No primeiro livro eu conto a minha tempestade. Neste, conto quem estava no barco comigo: a igreja.</p>
+      <ul>
+        <li>Os oito gestos simples que me seguraram no barco</li>
+        <li>O que a Bíblia ensina sobre cuidar uns dos outros</li>
+        <li>Um guia para a igreja cuidar de quem está doente: o que fazer, o que dizer e o que evitar</li>
+        <li>Os relatos do pastor e dos irmãos que estiveram ao meu lado</li>
+        <li>Trinta dias de promessas da Bíblia, um versículo por dia</li>
+      </ul>
+      <p>Para pastores, grupos de oração e famílias que cuidam de alguém.</p>
+    </div>
+  </div>
+</section>
+
 <section class="oferta" id="oferta">
   <div class="wrap">
-    <h2>Receba o livro agora</h2>
-    <div class="caixa">
-      <img class="capinha" src="img/capa.jpg" width="800" height="1200" loading="lazy" alt="">
-      <div class="kicker" style="color:#9a7a3c">Livro digital (PDF)</div>
-      <div class="preco">R$ 29,99</div>
-      <div class="parc sans">no Pix ou no cartão</div>
-      <ul>
-        <li>Leia no celular, no tablet ou no computador</li>
-        <li>Chega no seu e-mail logo depois da compra</li>
-        <li>Leitura simples, um capítulo por dia</li>
-        <li>Pode imprimir e dar de presente</li>
-      </ul>
-      <a class="btn comprar" href="#oferta">Quero o meu livro</a>
-      <p class="garantia sans">Garantia de 7 dias: se não gostar, você recebe o seu dinheiro de volta.</p>
+    <h2>Escolha a sua opção</h2>
+    <div class="planos">
+      <div class="caixa plano">
+        <div class="capas"><img src="img/capa.jpg" width="800" height="1200" loading="lazy" alt=""></div>
+        <div class="kicker" style="color:#9a7a3c">Livro digital</div>
+        <h3>Deus na Tempestade</h3>
+        <div class="preco">R$ 29,99</div>
+        <ul>
+          <li>A história completa, do diagnóstico à bonança</li>
+          <li>As promessas da Bíblia para as noites longas</li>
+          <li>Carta para os netos e oração final</li>
+        </ul>
+        <a class="btn btn-sec comprar-livro" href="#oferta">Quero só o livro</a>
+      </div>
+      <div class="caixa plano destaque">
+        <div class="selo">Recomendado</div>
+        <div class="capas"><img src="img/capa.jpg" width="800" height="1200" loading="lazy" alt=""><img src="img/capa-volume2.jpg" width="800" height="1200" loading="lazy" alt=""></div>
+        <div class="kicker" style="color:#9a7a3c">Combo · 2 livros digitais</div>
+        <h3>Deus na Tempestade + Ninguém Atravessa Sozinho</h3>
+        <div class="preco">R$ 45,90</div>
+        <ul>
+          <li>Os dois livros completos</li>
+          <li>O guia para a igreja cuidar de quem está doente</li>
+          <li>Trinta dias de promessas da Bíblia</li>
+          <li>Ótimo para dar de presente ao pastor ou ao grupo de oração</li>
+        </ul>
+        <a class="btn comprar-combo" href="#oferta">Quero o combo</a>
+      </div>
     </div>
+    <p class="nota-oferta sans">Pix ou cartão · Chega no seu e-mail logo depois da compra · Garantia de 7 dias: se não gostar, o dinheiro volta</p>
   </div>
 </section>
 
@@ -248,6 +302,7 @@
     <details><summary>Como eu recebo o livro?</summary><p>Logo depois que o pagamento é aprovado, chega no seu e-mail o link para baixar o PDF. No Pix, é na hora.</p></details>
     <details><summary>Preciso entender de computador?</summary><p>Não. É só tocar no link do e-mail e o livro abre no celular, como uma foto do WhatsApp.</p></details>
     <details><summary>O livro serve para quem não está doente?</summary><p>Sim. É uma história de fé para qualquer pessoa que esteja passando por um momento difícil, e também para igrejas e grupos de oração.</p></details>
+    <details><summary>Qual a diferença entre o livro e o combo?</summary><p>O livro é <i>Deus na Tempestade</i>, a minha história. O combo traz também o volume 2, <i>Ninguém Atravessa Sozinho</i>, sobre a importância da igreja, com um guia para cuidar de quem está doente e trinta dias de versículos.</p></details>
     <details><summary>Posso dar de presente?</summary><p>Pode. Muita gente compra para um familiar ou um irmão da igreja que está em tratamento.</p></details>
     <details><summary>O livro substitui o tratamento médico?</summary><p>Não. Eu fiz o tratamento indicado pelos médicos e recomendo que todos façam o mesmo. A fé e a medicina caminham juntas.</p></details>
   </div>
@@ -261,17 +316,21 @@
 </footer>
 
 <div class="barra sans">
-  <div class="t"><b>Deus na Tempestade</b>R$ 29,99 · livro digital</div>
+  <div class="t"><b>Deus na Tempestade</b>a partir de R$ 29,99</div>
   <a class="btn comprar" href="#oferta">Comprar</a>
 </div>
 
 <script>
-  // Cole aqui o link de compra da Cakto (ou Kiwify/Hotmart). Todos os botões "Comprar" passam a usar ele.
-  const LINK_DE_COMPRA = "";
+  // Cole aqui os links de checkout da Cakto (ou Kiwify/Hotmart).
+  const LINK_LIVRO = "";   // Deus na Tempestade, R$ 29,99
+  const LINK_COMBO = "";   // Combo com os dois livros, R$ 45,90
 
-  if (LINK_DE_COMPRA) {
-    document.querySelectorAll(".comprar").forEach(a => { a.href = LINK_DE_COMPRA; a.rel = "noopener"; });
+  function ligar(seletor, link) {
+    if (!link) return;
+    document.querySelectorAll(seletor).forEach(a => { a.href = link; a.rel = "noopener"; });
   }
+  ligar(".comprar-livro", LINK_LIVRO);
+  ligar(".comprar-combo", LINK_COMBO);
 
   const versos = [
     ["Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus; eu te esforço, e te ajudo, e te sustento com a destra da minha justiça.", "ISAÍAS 41:10"],
