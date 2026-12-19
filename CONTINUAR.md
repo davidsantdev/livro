@@ -71,7 +71,7 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
 Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo criado, order bump, páginas de obrigado e os três links no site (commit `241d6cb`, já no GitHub).
 
 6. **Publicar o site** no aurina.com.br (pelo outro computador, conforme o README) e testar a compra no celular.
-7. **Anúncio em vídeo: FEITO em 19/12/2026.** Arquivo final: `05-video/anuncio-reels-1080x1920.mp4` (1080x1920, 30 qps, 15 s, H.264 + AAC, volume -16 LUFS).
+7. **Anúncio em vídeo: FEITO em 19/12/2026.** Arquivo final: `05-video/anuncio-reels-1080x1920.mp4` (1080x1920, 30 qps, 15 s, H.264 + AAC, volume -16 LUFS). Uma cópia está no GitHub em `site-aurina/anuncios/` (fora da pasta `historia/`, então não vai para o site).
    - Cenas: barco na tempestade que se acalma com a luz (Flow) → David sorrindo com o livro (Flow) → capa com "Livro digital · R$ 29,99" e "Toque em Saiba mais".
    - Legendas no estilo do Instagram (caixa branca, letra preta; "Deus" e "75 anos" em dourado). Textos tirados de `04-anuncios/textos-dos-anuncios.md`.
    - Música: louvor instrumental **original**, gerado por `fontes/gerar_louvor.py` (piano e fundo suave em Ré maior). Sem direito autoral de terceiros.
