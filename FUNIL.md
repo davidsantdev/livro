@@ -62,7 +62,6 @@ Imagens em `04-anuncios` (no computador dos livros): feed, quadrado, stories e *
 ## 5. Antes de começar a vender
 
 - [ ] O autor leu e confirmou as partes em amarelo dos dois livros, e o amarelo foi retirado.
-- [ ] **A parte 4 do volume 2 ("Vozes da igreja") foi preenchida com relatos reais** do pastor Trovão e dos irmãos, gravados em áudio e transcritos. A página de vendas promete esses relatos.
 - [ ] Os PDFs finais foram gerados sem a página "Como revisar este rascunho".
 - [ ] Os três links de checkout foram colados no site e testados com uma compra.
 - [ ] A página está no ar com HTTPS em https://aurina.com.br/historia/
