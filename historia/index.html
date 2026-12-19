@@ -16,7 +16,14 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07101b">
-<!-- Pixel da Meta (Facebook): colar aqui o código do pixel quando a conta de anúncios estiver pronta -->
+<!-- Pixel da Meta "Livro Deus na Tempestade" (1490005103298858, separado do pixel da loja): visita e leitura da
+     página; ao tocar num botão de compra, "InitiateCheckout" (ver ligar() no fim). A compra é contada na página de obrigado. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1490005103298858');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, currency: 'BRL' });
+</script>
 <style>
   :root { --ouro:#e2b866; --ouro2:#c9963f; --noite:#07101b; --texto:#f6ecd8; --papel:#fbf7ef; --tinta:#25211b; --suave:#6d6458; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -325,12 +332,17 @@
   const LINK_LIVRO = "https://pay.cakto.com.br/5bmioys_1504123";   // Deus na Tempestade, R$ 29,99
   const LINK_COMBO = "https://pay.cakto.com.br/prcpbrk_1504585";   // Combo com os dois livros, R$ 45,90
 
-  function ligar(seletor, link) {
+  function ligar(seletor, link, valor, nome) {
     if (!link) return;
-    document.querySelectorAll(seletor).forEach(a => { a.href = link; a.rel = "noopener"; });
+    document.querySelectorAll(seletor).forEach(a => {
+      a.href = link; a.rel = "noopener";
+      a.addEventListener("click", () => {
+        if (window.fbq) fbq("track", "InitiateCheckout", { value: valor, currency: "BRL", content_name: nome });
+      });
+    });
   }
-  ligar(".comprar-livro", LINK_LIVRO);
-  ligar(".comprar-combo", LINK_COMBO);
+  ligar(".comprar-livro", LINK_LIVRO, 29.99, "Deus na Tempestade");
+  ligar(".comprar-combo", LINK_COMBO, 45.90, "Combo Deus na Tempestade");
 
   const versos = [
     ["Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus; eu te esforço, e te ajudo, e te sustento com a destra da minha justiça.", "ISAÍAS 41:10"],

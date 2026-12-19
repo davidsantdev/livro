@@ -6,7 +6,19 @@
 <meta name="robots" content="noindex">
 <title>Obrigado! · Deus na Tempestade</title>
 <meta name="theme-color" content="#07101b">
-<!-- Pixel da Meta: colar aqui o mesmo código do pixel da página de vendas (evento Purchase) -->
+<!-- Pixel da Meta "Livro Deus na Tempestade" (o mesmo da página de vendas). A Cakto manda o comprador para cá depois do
+     pagamento: aqui conta a compra (Purchase), uma vez por aba. Com ?combo=1 (combo ou volume 2) vale 45,90; sem, 29,99.
+     Se um dia o pixel for ligado dentro da Cakto, tire o Purchase daqui para não contar duas vezes. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1490005103298858');
+fbq('track', 'PageView');
+(function () {
+  var combo = new URLSearchParams(location.search).has('combo');
+  try { if (sessionStorage.getItem('dnt-compra')) return; sessionStorage.setItem('dnt-compra', '1'); } catch (e) {}
+  fbq('track', 'Purchase', { value: combo ? 45.90 : 29.99, currency: 'BRL', content_name: combo ? 'Combo Deus na Tempestade' : 'Deus na Tempestade' });
+})();
+</script>
 <style>
   :root { --ouro:#e2b866; --ouro2:#c9963f; --noite:#07101b; --texto:#f6ecd8; --papel:#fbf7ef; --tinta:#25211b; --suave:#6d6458; }
   * { box-sizing:border-box; margin:0; padding:0; }

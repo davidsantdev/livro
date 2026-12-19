@@ -70,7 +70,15 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
 
 Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo criado, order bump, páginas de obrigado e os três links no site (commit `241d6cb`, já no GitHub).
 
-6. **Publicar o site** no aurina.com.br (pelo outro computador, conforme o README) e testar a compra no celular.
+6. **Publicar o site: integrado em 19/12/2026 no repositório da loja** (`davidsantdev/joia`, o Next.js do aurina.com.br). A
+   pasta `historia/` daqui é copiada para `public/historia/` de lá por `node scripts/atualizar-historia.mjs` (troca os
+   caminhos relativos por `/historia/img/...` e põe `noindex`: o David não quer que cliente da loja de joias ache o livro
+   no Google). **Mudou algo em `historia/`? Faça o push aqui e avise:** a cópia da loja só muda quando o script roda lá e o
+   David publica a loja.
+   - **Pixel da Meta só do livro:** "Livro Deus na Tempestade" (`1490005103298858`), na mesma conta de anúncios da Aurina.
+     PageView + ViewContent na página de vendas, InitiateCheckout nos botões de compra, Purchase na página de obrigado
+     (29,99; 45,90 com `?combo=1`). A Cakto não está logada no outro computador; se ligar o pixel lá, tire o Purchase do
+     obrigado.
 7. **Anúncio em vídeo: FEITO em 19/12/2026.** Arquivo final: `05-video/anuncio-reels-1080x1920.mp4` (1080x1920, 30 qps, 15 s, H.264 + AAC, volume -16 LUFS). Uma cópia está no GitHub em `site-aurina/anuncios/` (fora da pasta `historia/`, então não vai para o site).
    - Cenas: barco na tempestade que se acalma com a luz (Flow) → David sorrindo com o livro (Flow) → capa com "Livro digital · R$ 29,99" e "Toque em Saiba mais".
    - Legendas no estilo do Instagram (caixa branca, letra preta; "Deus" e "75 anos" em dourado). Textos tirados de `04-anuncios/textos-dos-anuncios.md`.
@@ -78,7 +86,8 @@ Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo c
    - Para refazer: `python fontes/montar_anuncio.py <pasta-temporária>` (precisa de ffmpeg, numpy, scipy e Pillow; textos e tempos das legendas ficam no topo do script).
    - Clipes do Flow em `05-video/tempestade.mp4` e `05-video/david-livro.mp4`. Projeto no Flow: https://flow.google.com/project/5e9ae942-1773-4b6b-a272-a021d6981a9c (gastou 24 créditos grátis; baixar em 720p é grátis, 1080p pede plano).
    - O Flow Music deu erro e pede conta nova; não foi usado.
-8. **Facebook/Meta**: pixel na página (opcional) e subir os anúncios. Para Reels e Stories use o vídeo acima com o Texto 1 e o botão "Saiba mais". Quem cria e paga a campanha é o David.
+8. **Facebook/Meta**: pixel feito (item 6). Os anúncios estão sendo montados a partir do outro computador (repositório da
+   loja, `docs/estado-atual.md`), com o vídeo acima e um carrossel. Para Reels e Stories use o vídeo com o Texto 1 e o botão "Saiba mais".
 
 ## 5. O que só o David pode fazer
 
