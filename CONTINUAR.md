@@ -70,7 +70,7 @@ A conta da Cakto já está aberta no Chrome do David (extensão Claude in Chrome
 
 Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo criado, order bump, páginas de obrigado e os três links no site (commit `241d6cb`, já no GitHub).
 
-6. **Publicar o site: integrado em 19/12/2026 no repositório da loja** (`davidsantdev/joia`, o Next.js do aurina.com.br). A
+6. **Publicar o site: integrado em 19/12/2026 no repositório da loja** (`davidsantdev/loja-joia`, o Next.js do aurina.com.br). A
    pasta `historia/` daqui é copiada para `public/historia/` de lá por `node scripts/atualizar-historia.mjs` (troca os
    caminhos relativos por `/historia/img/...` e põe `noindex`: o David não quer que cliente da loja de joias ache o livro
    no Google). **Mudou algo em `historia/`? Faça o push aqui e avise:** a cópia da loja só muda quando o script roda lá e o
