@@ -88,6 +88,12 @@ Itens 1 a 5 da lista antiga **feitos em 19/12/2026**: volume 2 completo, combo c
    - O Flow Music deu erro e pede conta nova; não foi usado.
 8. **Facebook/Meta**: pixel feito (item 6). Os anúncios estão sendo montados a partir do outro computador (repositório da
    loja, `docs/estado-atual.md`), com o vídeo acima e um carrossel. Para Reels e Stories use o vídeo com o Texto 1 e o botão "Saiba mais".
+   - **19/12/2026, no ar:** campanha "Livro Deus na Tempestade - Vendas - dez-19 - R$ 20 dia", um conjunto só (Brasil,
+     35+, posicionamentos automáticos, compra no pixel do livro) com 7 anúncios de ângulos diferentes, para a Meta
+     escolher: vídeo reels 15 s, vídeo da cozinha 18 s, carrossel de 5 cartões e 4 imagens 1080x1350 em
+     `anuncios/estaticos/` (a mão: para quem cuida de alguém; a promessa: Isaías 41:10; a carta: texto em papel,
+     com cara de bilhete; a igreja com o combo, que leva a `#oferta`). Refazer as imagens:
+     `python anuncios/estaticos/gerar_estaticos.py <repo-livro> <pasta-dos-frames> <saída>` (frames do Flow, ver o topo do script).
 
 ## 5. O que só o David pode fazer
 
