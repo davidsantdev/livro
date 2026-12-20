@@ -27,6 +27,10 @@ fbq('init', '1490005103298858');
 fbq('track', 'PageView');
 fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 19.90, currency: 'BRL' });
 </script>
+<!-- Microsoft Clarity "Livro Deus na Tempestade" (zw2kjpnl5i, separado do projeto "Aurina" da loja): gravações e mapa de calor. -->
+<script>
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zw2kjpnl5i");
+</script>
 <style>
   :root {
     --noite:#0a1422; --noite2:#14243c; --ouro:#d9ad5b; --ouro-claro:#f1d79c; --ouro-escuro:#9a6e22;
@@ -517,6 +521,7 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 19.90, 
       a.href = link; a.rel = "noopener";
       a.addEventListener("click", () => {
         if (window.fbq) fbq("track", "InitiateCheckout", { value: valor, currency: "BRL", content_name: nome });
+        if (window.clarity) clarity("event", "clicou_comprar");
       });
     });
   }

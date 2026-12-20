@@ -45,6 +45,8 @@ capa em 3D, preço de lançamento e botão verde já na primeira tela do celular
 "Como você recebe o livro" em 3 passos, celular mostrando o PDF, selo de garantia de 7 dias, perguntas "É seguro
 comprar?" e "E se eu não gostar?", barra fixa com a capa e o preço. Fontes Playfair Display e Lora (Google Fonts).
 Sem depoimentos (não há compradores ainda; nunca inventar).
+**Clarity só do livro** (20/12/2026): projeto "Livro Deus na Tempestade", ID `zw2kjpnl5i`, nas duas páginas; o toque em
+comprar vira o evento `clicou_comprar` (filtro em Gravações → Eventos personalizados).
 
 ## 3. Cakto: onde parou
 
