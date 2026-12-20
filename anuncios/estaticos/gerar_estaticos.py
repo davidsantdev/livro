@@ -95,7 +95,7 @@ def faixa_do_livro(img, frase, y=1110):
     tx = x + cp.width + 36
     d.text((tx, y + 8), "Deus na Tempestade", font=fonte("georgiab.ttf", 50), fill="white")
     d.text((tx, y + 76), frase, font=fonte("georgiai.ttf", 31), fill=OURO)
-    d.text((tx, y + 128), "Livro digital · R$ 29,99", font=fonte("segoeuib.ttf", 34), fill=CREME)
+    d.text((tx, y + 128), "Livro digital · R$ 19,90", font=fonte("segoeuib.ttf", 34), fill=CREME)
 
 
 def fundo():
@@ -180,7 +180,7 @@ sombra(e, (x1, yc + 20, x2 + c2.width, yc + 60 + c2.height))
 e.paste(c1, (x1, yc))
 e.paste(c2, (x2, yc + 50))
 ys = yc + 50 + c2.height + 50
-texto = "Combo 2 livros · R$ 45,90"
+texto = "Combo 2 livros · R$ 29,90"
 fs = fonte("segoeuib.ttf", 50)
 wl = d.textlength(texto, font=fs)
 d.rounded_rectangle([(W - wl) / 2 - 30, ys, (W + wl) / 2 + 30, ys + 72], radius=16, fill=OURO)
