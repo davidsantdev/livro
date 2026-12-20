@@ -47,6 +47,10 @@ comprar?" e "E se eu não gostar?", barra fixa com a capa e o preço. Fontes Pla
 Sem depoimentos (não há compradores ainda; nunca inventar).
 **Clarity só do livro** (20/12/2026): projeto "Livro Deus na Tempestade", ID `zw2kjpnl5i`, nas duas páginas; o toque em
 comprar vira o evento `clicou_comprar` (filtro em Gravações → Eventos personalizados).
+**Vídeo do autor falando** (20/12/2026, `anuncios/anuncio-autor-falando-1080x1920.mp4`, montado por
+`anuncios/montar_fala_autor.py`): dois clipes do Google Flow (Veo 3.1 Lite, 10 créditos cada, modo Frames com a foto
+com o livro como quadro inicial e a fala em português entre aspas no comando). O David ouviu e aprovou a voz ("é
+literalmente a minha voz"). Os clipes do Flow fazem uma fusão feia no último meio segundo: cortar em ~7,4 s.
 
 ## 3. Cakto: onde parou
 
