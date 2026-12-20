@@ -34,10 +34,17 @@ Pasta principal neste computador: `C:\Users\Usuario\Documents\velho\`
 - O David publica no domínio a partir do **outro computador** dele. Instruções em `site-aurina/README.md`; o funil está explicado em `site-aurina/FUNIL.md`.
 - **Os PDFs nunca vão para o GitHub nem para o site** (`.gitignore` bloqueia `*.pdf`). Quem entrega o PDF é a Cakto.
 
-**Preços (funil):**
-- Livro 1: **R$ 29,99**
-- Combo com os dois livros: **R$ 45,90**
-- Volume 2 sozinho (order bump no checkout do livro 1 e oferta na página de obrigado): **R$ 15,91** (29,99 + 15,91 = 45,90)
+**Preços (funil), desde 20/12/2026** (antes: 29,99 / 45,90 / 15,91; baixados porque 12 visitas do anúncio não tocaram em comprar):
+- Livro 1: **R$ 19,90**
+- Combo com os dois livros: **R$ 29,90**
+- Volume 2 sozinho (order bump no checkout do livro 1 e oferta na página de obrigado): **R$ 10,00** (19,90 + 10,00 = 29,90)
+- A Cakto soma R$ 0,99 de "taxa de serviço" no checkout.
+
+**Página refeita em 20/12/2026** (o dono pediu "mais confiável, mais profissional"): faixa de confiança no topo,
+capa em 3D, preço de lançamento e botão verde já na primeira tela do celular (vai direto ao checkout do livro),
+"Como você recebe o livro" em 3 passos, celular mostrando o PDF, selo de garantia de 7 dias, perguntas "É seguro
+comprar?" e "E se eu não gostar?", barra fixa com a capa e o preço. Fontes Playfair Display e Lora (Google Fonts).
+Sem depoimentos (não há compradores ainda; nunca inventar).
 
 ## 3. Cakto: onde parou
 

@@ -8,31 +8,31 @@ Anúncio no Facebook/Instagram
         ▼
 aurina.com.br/historia/  (página de vendas)
         │
-        ├── "Quero só o livro"  → checkout Cakto: Deus na Tempestade, R$ 29,99
-        │                             └── order bump: + Ninguém Atravessa Sozinho por R$ 15,91
+        ├── "Quero só o livro"  → checkout Cakto: Deus na Tempestade, R$ 19,90
+        │                             └── order bump: + Ninguém Atravessa Sozinho por R$ 10,00
         │
-        └── "Quero o combo" (recomendado) → checkout Cakto: Combo, R$ 45,90
+        └── "Quero o combo" (recomendado) → checkout Cakto: Combo, R$ 29,90
         │
         ▼
 aurina.com.br/historia/obrigado/
-        ├── comprou só o livro → vê a oferta do volume 2 por R$ 15,91
+        ├── comprou só o livro → vê a oferta do volume 2 por R$ 10,00
         └── comprou o combo   → (?combo=1) não vê a oferta
         │
         ▼
 E-mail da Cakto com o PDF
 ```
 
-R$ 29,99 + R$ 15,91 = R$ 45,90. Quem compra só o livro e depois completa paga o mesmo que o combo, nem mais nem menos.
+R$ 19,90 + R$ 10,00 = R$ 29,90. Quem compra só o livro e depois completa paga o mesmo que o combo, nem mais nem menos.
 
 ## 1. Produtos a cadastrar na Cakto
 
 | Produto | Preço | Arquivo entregue |
 |---|---|---|
-| Deus na Tempestade | R$ 29,99 | PDF do volume 1 |
-| Combo: Deus na Tempestade + Ninguém Atravessa Sozinho | R$ 45,90 | os dois PDFs |
-| Ninguém Atravessa Sozinho (complemento) | R$ 15,91 | PDF do volume 2 |
+| Deus na Tempestade | R$ 19,90 | PDF do volume 1 |
+| Combo: Deus na Tempestade + Ninguém Atravessa Sozinho | R$ 29,90 | os dois PDFs |
+| Ninguém Atravessa Sozinho (complemento) | R$ 10,00 | PDF do volume 2 |
 
-- No checkout do **livro sozinho**, ative o **order bump** com o produto "Ninguém Atravessa Sozinho (complemento)". A Cakto tem essa função; ela aparece na documentação da API em `order-bumps`. Sugestão de texto: *"Sim! Quero também o volume 2, sobre a importância da igreja na tempestade, por apenas + R$ 15,91."*
+- No checkout do **livro sozinho**, ative o **order bump** com o produto "Ninguém Atravessa Sozinho (complemento)". A Cakto tem essa função; ela aparece na documentação da API em `order-bumps`. Sugestão de texto: *"Sim! Quero também o volume 2, sobre a importância da igreja na tempestade, por apenas + R$ 10,00."*
 - **Página depois da compra.** Se a Cakto permitir redirecionar o cliente depois do pagamento (confira nas configurações do produto), use:
   - livro sozinho → `https://aurina.com.br/historia/obrigado/`
   - combo e complemento → `https://aurina.com.br/historia/obrigado/?combo=1`

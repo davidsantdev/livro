@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deus na Tempestade · Uma história real de fé e superação</title>
-<meta name="description" content="Aos 75 anos, David Santos da Costa conta como a fé, a igreja e a Palavra de Deus o sustentaram na luta contra o câncer. Livro digital por R$ 29,99.">
+<meta name="description" content="Aos 75 anos, David Santos da Costa conta como a fé, a igreja e a Palavra de Deus o sustentaram na luta contra o câncer. Livro digital por R$ 19,90.">
 <link rel="canonical" href="https://aurina.com.br/historia/">
 <meta property="og:type" content="book">
 <meta property="og:locale" content="pt_BR">
@@ -15,162 +15,302 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#07101b">
+<meta name="theme-color" content="#0a1422">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
 <!-- Pixel da Meta "Livro Deus na Tempestade" (1490005103298858, separado do pixel da loja): visita e leitura da
      página; ao tocar num botão de compra, "InitiateCheckout" (ver ligar() no fim). A compra é contada na página de obrigado. -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1490005103298858');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, currency: 'BRL' });
+fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 19.90, currency: 'BRL' });
 </script>
 <style>
-  :root { --ouro:#e2b866; --ouro2:#c9963f; --noite:#07101b; --texto:#f6ecd8; --papel:#fbf7ef; --tinta:#25211b; --suave:#6d6458; }
+  :root {
+    --noite:#0a1422; --noite2:#14243c; --ouro:#d9ad5b; --ouro-claro:#f1d79c; --ouro-escuro:#9a6e22;
+    --papel:#faf6ee; --tinta:#1e1a15; --suave:#665d51; --linha:#e8dcc5; --verde:#15904a; --verde-escuro:#0f7439;
+    --serifa:'Lora', Georgia, 'Times New Roman', serif; --titulo:'Playfair Display', Georgia, serif;
+    --ui:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; }
-  body { font-family: Georgia, 'Times New Roman', serif; color:var(--tinta); background:var(--papel); font-size:20px; line-height:1.65; padding-bottom:84px; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { font-family:var(--serifa); color:var(--tinta); background:var(--papel); font-size:19px; line-height:1.7; padding-bottom:78px; }
   img { max-width:100%; height:auto; display:block; }
-  .wrap { max-width:1060px; margin:0 auto; padding:0 22px; }
-  .sans { font-family:'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; }
-  .kicker { font-family:'Segoe UI', system-ui, Arial, sans-serif; letter-spacing:.25em; font-size:14px; color:var(--ouro); text-transform:uppercase; }
-  .btn { display:inline-block; background:linear-gradient(#f3d38c,#d29e45); color:#1b1306; font-family:'Segoe UI', system-ui, Arial, sans-serif; font-weight:700; font-size:21px; padding:18px 38px; border-radius:999px; text-decoration:none; box-shadow:0 8px 24px rgba(210,158,69,.35); transition:transform .15s, filter .15s; }
-  .btn:hover { filter:brightness(1.06); transform:translateY(-1px); }
-  .btn:focus-visible { outline:3px solid #fff; outline-offset:3px; }
-  h2 { font-size:36px; font-weight:normal; line-height:1.2; margin-bottom:22px; }
-  section { padding:72px 0; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  .ui { font-family:var(--ui); }
+  h1, h2, h3 { font-family:var(--titulo); font-weight:700; line-height:1.15; letter-spacing:-.01em; }
+  h2 { font-size:32px; margin-bottom:18px; }
+  section { padding:64px 0; }
+  .centro { text-align:center; }
+  .kicker { font-family:var(--ui); font-weight:600; letter-spacing:.18em; font-size:12.5px; text-transform:uppercase; color:var(--ouro); }
+  .kicker.escuro { color:var(--ouro-escuro); }
+  .icone { width:18px; height:18px; flex:none; }
+
+  /* botões */
+  .btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; background:var(--verde); color:#fff;
+         font-family:var(--ui); font-weight:700; font-size:19px; letter-spacing:.01em; padding:17px 22px; border-radius:12px;
+         text-decoration:none; text-align:center; line-height:1.25; box-shadow:0 6px 0 var(--verde-escuro), 0 12px 26px rgba(21,144,74,.28); transition:transform .12s, box-shadow .12s; }
+  .btn:hover { transform:translateY(1px); box-shadow:0 5px 0 var(--verde-escuro), 0 10px 22px rgba(21,144,74,.28); }
+  .btn:active { transform:translateY(4px); box-shadow:0 2px 0 var(--verde-escuro); }
+  .btn:focus-visible { outline:3px solid var(--ouro-claro); outline-offset:3px; }
+  .btn .seta { font-size:22px; line-height:1; }
+  .btn-claro { background:#fff; color:var(--verde-escuro); border:2px solid var(--verde); box-shadow:0 4px 0 #cfe6d8; }
+  .btn-claro:hover { box-shadow:0 3px 0 #cfe6d8; }
+
+  /* faixa de confiança no topo */
+  .faixa { background:#060d17; color:#d9cfbb; font-family:var(--ui); font-size:13px; }
+  .faixa .wrap { display:flex; justify-content:center; flex-wrap:wrap; gap:4px 18px; padding-top:8px; padding-bottom:8px; }
+  .faixa span { display:inline-flex; align-items:center; gap:6px; }
+  .faixa .icone { width:15px; height:15px; color:var(--ouro); }
 
   /* topo */
-  .hero { background:radial-gradient(circle at 72% 38%,#3d2d14 0,#0b1522 52%,var(--noite) 100%); color:var(--texto); padding:64px 0 76px; }
-  .hero .wrap { display:grid; grid-template-columns:1.1fr .9fr; gap:52px; align-items:center; }
-  .hero h1 { font-size:58px; line-height:1.05; font-weight:normal; margin:14px 0 18px; }
-  .hero h1 b { display:block; font-size:72px; }
-  .hero .sub { font-size:22px; opacity:.92; margin-bottom:28px; }
-  .preco-topo { font-size:20px; margin-bottom:22px; }
-  .preco-topo strong { font-size:34px; color:#fff; font-weight:normal; }
-  .hero .mini { font-size:15px; opacity:.75; margin-top:14px; }
-  .hero img { width:100%; max-width:390px; margin:0 auto; border-radius:4px; box-shadow:0 30px 70px rgba(0,0,0,.65); }
+  .hero { background:radial-gradient(ellipse at 75% 30%, #3a2b12 0, #0e1a2c 55%, var(--noite) 100%); color:#f6ecd8; padding:26px 0 40px; }
+  .hero-grid { display:grid; grid-template-columns:118px 1fr; gap:18px 20px; align-items:center; }
+  .hero h1 { font-size:36px; margin:8px 0 0; color:#fff; }
+  .hero h1 span { display:block; color:var(--ouro-claro); }
+  .hero .sub { grid-column:1 / -1; font-size:18.5px; line-height:1.55; color:#ece2cf; }
+  .hero .compra { grid-column:1 / -1; }
+  .capa3d { position:relative; transform:perspective(800px) rotateY(-16deg); transform-origin:left center; }
+  .capa3d img { border-radius:2px 4px 4px 2px; box-shadow:14px 16px 34px rgba(0,0,0,.6); }
+  .capa3d::before { content:""; position:absolute; inset:0; border-radius:2px 4px 4px 2px; pointer-events:none;
+                    background:linear-gradient(90deg, rgba(255,255,255,.22) 0, rgba(255,255,255,0) 2.5%, rgba(0,0,0,.28) 3.5%, rgba(0,0,0,0) 9%); }
+  .capa3d::after { content:""; position:absolute; top:1.5%; bottom:1.5%; right:-7px; width:7px; border-radius:0 2px 2px 0;
+                   background:repeating-linear-gradient(90deg, #f2ede2 0 1px, #cfc6b4 1px 2px); transform:skewY(-6deg); transform-origin:left; }
+
+  .caixa-compra { background:rgba(255,255,255,.06); border:1px solid rgba(217,173,91,.35); border-radius:16px; padding:18px 18px 16px; margin-top:4px; }
+  .linha-preco { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:14px; font-family:var(--ui); }
+  .linha-preco .rotulo { font-size:14px; line-height:1.35; color:#d9cfbb; }
+  .linha-preco .rotulo b { display:block; color:var(--ouro-claro); font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
+  .linha-preco .valor { font-size:38px; font-weight:800; color:#fff; white-space:nowrap; letter-spacing:-.02em; }
+  .linha-preco .valor small { font-size:20px; font-weight:700; margin-right:3px; }
+  .nota-compra { font-family:var(--ui); font-size:13.5px; color:#cbbfa8; text-align:center; margin-top:12px; }
+
+  .selos { list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:16px; font-family:var(--ui); }
+  .selos li { display:flex; flex-direction:column; align-items:center; text-align:center; gap:5px; font-size:12.5px; line-height:1.3; color:#d9cfbb; }
+  .selos .icone { width:24px; height:24px; color:var(--ouro); }
+
+  /* como funciona */
+  .passos { background:#fff; padding:44px 0; border-bottom:1px solid var(--linha); }
+  .passos h2 { font-size:26px; text-align:center; margin-bottom:24px; }
+  .passos ol { list-style:none; display:grid; gap:14px; counter-reset:p; }
+  .passos li { display:grid; grid-template-columns:44px 1fr; gap:14px; align-items:start; font-family:var(--ui); font-size:16px; line-height:1.5; color:var(--suave); }
+  .passos li::before { counter-increment:p; content:counter(p); width:44px; height:44px; border-radius:50%; background:var(--noite); color:var(--ouro-claro);
+                       display:flex; align-items:center; justify-content:center; font-family:var(--titulo); font-size:21px; font-weight:700; }
+  .passos li b { display:block; color:var(--tinta); font-size:17px; }
 
   /* história */
-  .historia .wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:52px; align-items:center; }
-  .historia img { border-radius:12px; box-shadow:0 18px 44px rgba(0,0,0,.18); }
+  .historia .wrap { display:grid; gap:30px; align-items:center; }
+  .historia figure img { border-radius:14px; box-shadow:0 18px 44px rgba(0,0,0,.16); }
+  .historia figcaption { font-family:var(--ui); font-size:13.5px; color:var(--suave); text-align:center; margin-top:10px; }
+  .historia h2 { font-style:italic; font-weight:500; }
   .historia p { margin-bottom:14px; }
-  .assinatura { font-style:italic; color:var(--ouro2); }
+  .assinatura { font-family:var(--titulo); font-style:italic; font-size:22px; color:var(--ouro-escuro); }
 
   /* trecho */
-  .trecho { background:#fff; }
-  .trecho .pagina { max-width:720px; margin:0 auto; background:var(--papel); border:1px solid #ece2cc; border-radius:6px; padding:44px 46px; box-shadow:0 14px 36px rgba(0,0,0,.07); position:relative; }
-  .trecho .pagina p { margin-bottom:14px; text-align:justify; hyphens:auto; }
-  .trecho .cap { text-align:center; color:var(--ouro2); letter-spacing:.2em; font-size:13px; margin-bottom:6px; }
-  .trecho h3 { text-align:center; font-weight:normal; font-size:27px; margin-bottom:24px; }
-  .trecho .continua { text-align:center; font-style:italic; color:var(--suave); margin-top:18px; }
+  .trecho { background:#f3ece0; }
+  .pagina { max-width:700px; margin:0 auto; background:#fffdf8; border:1px solid var(--linha); border-radius:4px; padding:40px 26px 32px;
+            box-shadow:0 1px 0 #e9dfcc, 0 3px 0 #fbf8f1, 0 4px 0 #e5dac6, 0 20px 40px rgba(60,40,10,.10); }
+  .pagina p { margin-bottom:14px; text-align:justify; hyphens:auto; }
+  .pagina .cap { text-align:center; color:var(--ouro-escuro); letter-spacing:.22em; font-size:12px; font-family:var(--ui); font-weight:600; }
+  .pagina h3 { text-align:center; font-size:25px; margin:6px 0 22px; }
+  .pagina p:first-of-type::first-letter { font-family:var(--titulo); float:left; font-size:62px; line-height:.9; padding:6px 8px 0 0; color:var(--ouro-escuro); }
+  .continua { text-align:center; font-style:italic; color:var(--suave); margin-top:6px; }
+  .cta-meio { max-width:460px; margin:30px auto 0; }
+  .cta-meio .nota { font-family:var(--ui); font-size:13.5px; color:var(--suave); text-align:center; margin-top:12px; }
 
   /* versículos */
-  .versos { background:var(--noite); color:var(--texto); }
-  .versos h2 { text-align:center; }
-  .versos .intro { text-align:center; max-width:680px; margin:0 auto 38px; opacity:.88; }
-  .hoje { max-width:760px; margin:0 auto 46px; text-align:center; border:1px solid rgba(226,184,102,.45); border-radius:16px; padding:34px 28px; background:rgba(226,184,102,.06); }
-  .hoje blockquote { font-size:28px; font-style:italic; line-height:1.45; min-height:3em; }
-  .hoje cite { display:block; font-style:normal; letter-spacing:.2em; font-size:14px; color:var(--ouro); margin:14px 0 22px; }
-  .hoje button { background:none; border:1.5px solid var(--ouro); color:var(--ouro); border-radius:999px; padding:12px 26px; font-size:17px; cursor:pointer; }
-  .hoje button:hover { background:rgba(226,184,102,.12); }
-  .grade { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-  .card { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px 24px 22px; }
-  .card .quando { font-size:14px; letter-spacing:.14em; text-transform:uppercase; color:var(--ouro); margin-bottom:10px; }
-  .card p { font-style:italic; font-size:19px; line-height:1.5; }
-  .card cite { display:block; font-style:normal; font-size:13px; letter-spacing:.16em; color:#bfae8c; margin-top:12px; }
+  .versos { background:var(--noite); color:#f6ecd8; }
+  .versos .intro { text-align:center; max-width:640px; margin:0 auto 32px; color:#ddd2bd; }
+  .hoje { max-width:740px; margin:0 auto 34px; text-align:center; border:1px solid rgba(217,173,91,.45); border-radius:18px; padding:30px 22px; background:rgba(217,173,91,.06); }
+  .hoje blockquote { font-size:24px; font-style:italic; line-height:1.5; min-height:3em; }
+  .hoje cite { display:block; font-style:normal; letter-spacing:.2em; font-size:13px; color:var(--ouro); margin:14px 0 20px; font-family:var(--ui); font-weight:600; }
+  .hoje button { background:none; border:1.5px solid var(--ouro); color:var(--ouro-claro); border-radius:999px; padding:11px 24px; font-size:16px; cursor:pointer; font-family:var(--ui); }
+  .hoje button:hover { background:rgba(217,173,91,.12); }
+  .grade { display:grid; gap:14px; }
+  .card { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:20px 22px; }
+  .card .quando { font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ouro); margin-bottom:8px; font-family:var(--ui); font-weight:600; }
+  .card p { font-style:italic; font-size:18px; line-height:1.55; }
+  .card cite { display:block; font-style:normal; font-size:12px; letter-spacing:.16em; color:#bfae8c; margin-top:10px; font-family:var(--ui); }
 
   /* dentro do livro */
-  .dentro ul { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:14px 34px; }
-  .dentro li { padding-left:30px; position:relative; }
-  .dentro li::before { content:"✦"; position:absolute; left:0; color:var(--ouro2); }
+  .dentro .wrap { display:grid; gap:34px; align-items:center; }
+  .dentro ul { list-style:none; display:grid; gap:12px; }
+  .dentro li { padding-left:34px; position:relative; line-height:1.5; }
+  .dentro li::before { content:""; position:absolute; left:0; top:3px; width:22px; height:22px; border-radius:50%; background:#e3f2e8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315904a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat; }
+  .celular { width:220px; margin:0 auto; background:#111; border-radius:34px; padding:12px; box-shadow:0 24px 50px rgba(0,0,0,.28), inset 0 0 0 2px #333; position:relative; }
+  .celular::before { content:""; position:absolute; top:18px; left:50%; width:58px; height:6px; margin-left:-29px; border-radius:6px; background:#2a2a2a; z-index:1; }
+  .celular .tela { border-radius:24px; overflow:hidden; background:#fff; }
+  .celular .barra-pdf { font-family:var(--ui); font-size:10.5px; color:#555; background:#f1f1f1; padding:22px 10px 6px; display:flex; justify-content:space-between; }
+  .celular img { width:100%; }
+  .info-livro { font-family:var(--ui); font-size:14px; color:var(--suave); text-align:center; margin-top:14px; }
 
   /* autor */
   .autor { background:#fff; }
-  .autor .wrap { display:grid; grid-template-columns:220px 1fr; gap:40px; align-items:center; max-width:880px; }
-  .autor img { width:220px; height:220px; border-radius:50%; border:6px solid var(--ouro); box-shadow:0 10px 30px rgba(0,0,0,.15); }
-
-  /* oferta */
-  .oferta { text-align:center; }
-  .caixa { background:#fff; border:2px solid var(--ouro); border-radius:18px; max-width:580px; margin:0 auto; padding:42px 32px; box-shadow:0 18px 44px rgba(0,0,0,.08); }
-  .caixa .capinha { width:150px; margin:0 auto 18px; border-radius:3px; box-shadow:0 10px 24px rgba(0,0,0,.25); }
-  .preco { font-size:58px; line-height:1.1; margin:6px 0 2px; }
-  .preco small { font-size:22px; }
-  .caixa .parc { color:var(--suave); font-size:16px; }
-  .caixa ul { list-style:none; text-align:left; margin:22px auto 28px; max-width:410px; }
-  .caixa li { padding:6px 0 6px 30px; position:relative; }
-  .caixa li::before { content:"✓"; position:absolute; left:0; color:#3c8a4a; font-weight:bold; }
-  .garantia { font-size:15px; color:var(--suave); margin-top:18px; }
+  .autor .wrap { display:grid; gap:24px; align-items:center; max-width:860px; text-align:center; }
+  .autor img { width:170px; height:170px; border-radius:50%; border:5px solid var(--ouro); box-shadow:0 10px 30px rgba(0,0,0,.15); margin:0 auto; }
+  .autor .local { font-family:var(--ui); font-size:14px; color:var(--suave); margin:-8px 0 12px; }
 
   /* volume 2 */
-  .volume2 .wrap { display:grid; grid-template-columns:.8fr 1.2fr; gap:52px; align-items:center; }
-  .volume2 img { max-width:340px; margin:0 auto; border-radius:4px; box-shadow:0 24px 50px rgba(0,0,0,.35); }
-  .volume2 ul { list-style:none; margin:16px 0 18px; }
-  .volume2 li { padding:5px 0 5px 30px; position:relative; }
-  .volume2 li::before { content:"✦"; position:absolute; left:0; color:var(--ouro2); }
-  .planos { display:grid; grid-template-columns:1fr 1fr; gap:26px; max-width:980px; margin:0 auto; align-items:stretch; }
-  .plano { max-width:none; margin:0; display:flex; flex-direction:column; align-items:center; position:relative; }
-  .plano h3 { font-weight:normal; font-size:24px; line-height:1.25; margin:6px 0 4px; min-height:2.5em; }
-  .plano ul { flex:1; }
-  .destaque { border-width:3px; box-shadow:0 22px 54px rgba(201,150,63,.28); }
-  .selo { position:absolute; top:-16px; left:50%; transform:translateX(-50%); background:var(--noite); color:var(--ouro); font-family:'Segoe UI', system-ui, Arial, sans-serif; font-size:14px; letter-spacing:.15em; text-transform:uppercase; padding:6px 16px; border-radius:999px; white-space:nowrap; }
-  .capas { display:flex; justify-content:center; margin-bottom:18px; }
-  .capas img { width:118px; border-radius:3px; box-shadow:0 10px 24px rgba(0,0,0,.25); }
-  .capas img + img { margin-left:-26px; margin-top:14px; }
-  .btn-sec { background:#fff; border:2px solid var(--ouro2); box-shadow:none; }
-  .nota-oferta { text-align:center; color:var(--suave); font-size:15px; margin-top:24px; }
+  .volume2 .wrap { display:grid; gap:28px; align-items:center; }
+  .volume2 .capa3d { max-width:200px; margin:0 auto; }
+  .volume2 ul { list-style:none; margin:14px 0 16px; }
+  .volume2 li { padding:4px 0 4px 28px; position:relative; }
+  .volume2 li::before { content:"✦"; position:absolute; left:0; color:var(--ouro-escuro); }
+
+  /* oferta */
+  .oferta { background:linear-gradient(#f3ece0, var(--papel)); }
+  .oferta h2 { text-align:center; }
+  .oferta .intro { text-align:center; color:var(--suave); margin:-6px auto 34px; font-family:var(--ui); font-size:16px; }
+  .planos { display:grid; gap:30px; max-width:940px; margin:0 auto; align-items:stretch; }
+  .plano { background:#fff; border:1px solid var(--linha); border-radius:20px; padding:34px 24px 26px; text-align:center; display:flex; flex-direction:column; position:relative; box-shadow:0 14px 36px rgba(60,40,10,.08); }
+  .plano.destaque { border:2px solid var(--ouro); box-shadow:0 22px 50px rgba(154,110,34,.20); }
+  .selo { position:absolute; top:-15px; left:50%; transform:translateX(-50%); background:var(--noite); color:var(--ouro-claro); font-family:var(--ui); font-weight:600; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; padding:6px 16px; border-radius:999px; white-space:nowrap; }
+  .capas { display:flex; justify-content:center; margin-bottom:16px; height:170px; }
+  .capas img { height:160px; width:auto; border-radius:2px 3px 3px 2px; box-shadow:6px 10px 22px rgba(0,0,0,.28); }
+  .capas img + img { margin-left:-30px; margin-top:12px; }
+  .plano h3 { font-size:22px; margin:6px 0 2px; }
+  .plano .formato { font-family:var(--ui); font-size:13.5px; color:var(--suave); }
+  .preco { font-family:var(--ui); font-weight:800; font-size:46px; letter-spacing:-.02em; line-height:1.1; margin:14px 0 2px; color:var(--tinta); }
+  .preco small { font-size:22px; font-weight:700; margin-right:4px; }
+  .plano .pagamento { font-family:var(--ui); font-size:13.5px; color:var(--suave); margin-bottom:18px; }
+  .plano ul { list-style:none; text-align:left; margin:0 auto 22px; max-width:380px; flex:1; font-size:17px; }
+  .plano li { padding:5px 0 5px 32px; position:relative; line-height:1.45; }
+  .plano li::before { content:""; position:absolute; left:0; top:8px; width:20px; height:20px; border-radius:50%; background:#e3f2e8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315904a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/13px no-repeat; }
+  .formas { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:8px 16px; margin-top:28px; font-family:var(--ui); font-size:13.5px; color:var(--suave); }
+  .formas span { display:inline-flex; align-items:center; gap:6px; }
+  .formas .icone { color:var(--verde); }
+
+  /* garantia */
+  .garantia { padding:20px 0 64px; background:var(--papel); }
+  .garantia .caixa { max-width:760px; margin:0 auto; display:grid; justify-items:center; text-align:center; gap:16px; align-items:center; background:#fff; border:1px solid var(--linha); border-radius:18px; padding:24px 22px; }
+  .medalha { width:96px; height:96px; border-radius:50%; background:radial-gradient(circle at 35% 30%, #f6dfa6, #c9962f 70%); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#3b2a08; font-family:var(--ui); box-shadow:0 0 0 5px #fff, 0 0 0 7px #e1c278, 0 10px 22px rgba(0,0,0,.18); }
+  .medalha b { font-size:30px; line-height:1; font-weight:800; }
+  .medalha span { font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; }
+  .garantia h3 { font-size:22px; margin-bottom:4px; }
+  .garantia p { font-size:16.5px; line-height:1.55; color:var(--suave); }
 
   /* perguntas */
-  .faq details { background:#fff; border-radius:12px; padding:18px 22px; margin-bottom:12px; border:1px solid #efe6d3; }
-  .faq summary { cursor:pointer; font-weight:bold; }
-  .faq details p { margin-top:10px; }
+  .faq { background:#fff; }
+  .faq .wrap { max-width:800px; }
+  .faq h2 { text-align:center; margin-bottom:26px; }
+  .faq details { border-bottom:1px solid var(--linha); padding:16px 4px; }
+  .faq summary { cursor:pointer; font-family:var(--ui); font-weight:600; font-size:17px; list-style:none; display:flex; justify-content:space-between; gap:14px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; font-size:24px; line-height:1; color:var(--ouro-escuro); }
+  .faq details[open] summary::after { content:"−"; }
+  .faq details p { margin-top:10px; font-size:17.5px; color:#3b352d; }
 
-  footer { background:var(--noite); color:#cdbfa3; text-align:center; padding:40px 22px; font-size:15px; line-height:1.7; }
-  footer b { color:var(--texto); font-weight:normal; }
+  footer { background:var(--noite); color:#b9ad96; text-align:center; padding:38px 20px; font-family:var(--ui); font-size:13.5px; line-height:1.8; }
+  footer b { color:#f6ecd8; font-weight:600; }
+  footer .seguro { display:inline-flex; align-items:center; gap:6px; color:#d9cfbb; margin-bottom:8px; }
+  footer .seguro .icone { color:var(--ouro); width:16px; height:16px; }
 
   /* barra fixa de compra no celular */
-  .barra { position:fixed; left:0; right:0; bottom:0; background:rgba(7,16,27,.97); color:var(--texto); display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 18px; box-shadow:0 -6px 20px rgba(0,0,0,.25); z-index:10; }
-  .barra .t { font-size:16px; line-height:1.3; }
-  .barra .t b { display:block; font-size:18px; font-weight:normal; }
-  .barra .btn { font-size:17px; padding:12px 22px; }
+  .barra { position:fixed; left:0; right:0; bottom:0; background:rgba(10,20,34,.98); color:#f6ecd8; display:flex; align-items:center; gap:12px; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); box-shadow:0 -6px 20px rgba(0,0,0,.25); z-index:10; font-family:var(--ui); }
+  .barra img { width:34px; border-radius:2px; box-shadow:0 2px 6px rgba(0,0,0,.4); }
+  .barra .t { flex:1; font-size:13px; line-height:1.3; color:#cbbfa8; }
+  .barra .t b { display:block; font-size:19px; color:#fff; font-weight:800; }
+  .barra .btn { width:auto; font-size:16px; padding:12px 20px; border-radius:10px; box-shadow:0 4px 0 var(--verde-escuro); }
 
-  @media (max-width:820px) {
-    body { font-size:19px; }
-    section { padding:54px 0; }
-    h2 { font-size:29px; }
-    .hero { text-align:center; padding:44px 0 56px; }
-    .hero .wrap, .historia .wrap, .autor .wrap { grid-template-columns:1fr; gap:34px; }
-    .hero h1 { font-size:42px; } .hero h1 b { font-size:54px; }
-    .hero img { max-width:280px; grid-row:1; }
-    .grade { grid-template-columns:1fr; }
-    .dentro ul { grid-template-columns:1fr; }
-    .trecho .pagina { padding:30px 24px; }
-    .hoje blockquote { font-size:23px; }
-    .autor .wrap { text-align:center; } .autor img { margin:0 auto; }
-    .volume2 .wrap { grid-template-columns:1fr; gap:30px; } .volume2 img { max-width:240px; }
-    .planos { grid-template-columns:1fr; gap:34px; } .destaque { order:-1; } .plano h3 { min-height:0; }
+  @media (min-width:820px) {
+    body { font-size:20px; padding-bottom:0; }
+    .barra { display:none; }
+    h2 { font-size:40px; }
+    section { padding:84px 0; }
+    .hero { padding:56px 0 70px; }
+    .hero-grid { grid-template-columns:1.15fr .85fr; gap:0 64px; }
+    .hero-grid > .capa3d { grid-column:2; grid-row:1 / span 4; max-width:360px; justify-self:center; }
+    .hero h1 { font-size:66px; }
+    .hero .sub { grid-column:1; font-size:21px; margin:20px 0 26px; }
+    .hero .compra { grid-column:1; max-width:520px; }
+    .hero .titulo { grid-column:1; }
+    .passos ol { grid-template-columns:repeat(3,1fr); gap:28px; }
+    .historia .wrap { grid-template-columns:.85fr 1.15fr; gap:56px; }
+    .pagina { padding:50px 56px 40px; }
+    .grade { grid-template-columns:repeat(3,1fr); gap:18px; }
+    .dentro .wrap { grid-template-columns:1.3fr .7fr; gap:60px; }
+    .dentro ul { grid-template-columns:1fr 1fr; gap:14px 30px; }
+    .autor .wrap { grid-template-columns:200px 1fr; text-align:left; gap:40px; }
+    .autor img { width:200px; height:200px; }
+    .volume2 .wrap { grid-template-columns:.7fr 1.3fr; gap:56px; }
+    .volume2 .capa3d { max-width:280px; }
+    .planos { grid-template-columns:1fr 1fr; }
+    .garantia .caixa { grid-template-columns:96px 1fr; justify-items:start; text-align:left; gap:24px; }
+    .hoje blockquote { font-size:28px; }
   }
-  @media (min-width:821px) { .barra { display:none; } body { padding-bottom:0; } }
+  @media (max-width:819px) {
+    .planos .destaque { order:-1; }
+  }
+  @media (max-width:360px) {
+    .hero h1 { font-size:31px; }
+    .hero-grid { grid-template-columns:100px 1fr; }
+    .linha-preco .valor { font-size:33px; }
+  }
 </style>
 </head>
 <body>
 
-<header class="hero">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cadeado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-cartao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></symbol>
+  <symbol id="i-pix" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.8l3.6 3.6-3.6 3.6-3.6-3.6zM12 14l3.6 3.6-3.6 3.6-3.6-3.6zM6.4 8.4L10 12l-3.6 3.6L2.8 12zM17.6 8.4L21.2 12l-3.6 3.6L14 12z"/></symbol>
+</svg>
+
+<div class="faixa">
   <div class="wrap">
-    <div>
-      <div class="kicker">Uma história real de fé e superação</div>
-      <h1>Deus na<b>Tempestade</b></h1>
-      <p class="sub">Aos 75 anos, eu conto como a fé, a igreja e a Palavra de Deus me sustentaram na luta contra o câncer.</p>
-      <p class="preco-topo sans">Livro digital a partir de <strong>R$ 29,99</strong></p>
-      <a class="btn comprar" href="#oferta">Quero o meu livro</a>
-      <p class="mini sans">Pix ou cartão · Você recebe na hora, no seu e-mail</p>
+    <span><svg class="icone"><use href="#i-cadeado"/></svg>Compra segura</span>
+    <span><svg class="icone"><use href="#i-email"/></svg>Entrega imediata no e-mail</span>
+    <span><svg class="icone"><use href="#i-escudo"/></svg>Garantia de 7 dias</span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="capa3d"><img src="img/capa.jpg" width="800" height="1200" fetchpriority="high" alt="Capa do livro Deus na Tempestade, de David Santos da Costa: Jesus em pé num barco, com a mão erguida, acalmando o mar."></div>
+    <div class="titulo">
+      <div class="kicker">Uma história real de fé</div>
+      <h1>Deus na <span>Tempestade</span></h1>
     </div>
-    <img src="img/capa.jpg" width="800" height="1200" alt="Capa do livro Deus na Tempestade, de David Santos da Costa: Jesus em pé num barco, com a mão erguida, acalmando o mar.">
+    <p class="sub">Aos 75 anos, eu conto como a fé, a igreja e a Palavra de Deus me sustentaram na luta contra o câncer.</p>
+    <div class="compra">
+      <div class="caixa-compra">
+        <div class="linha-preco">
+          <div class="rotulo"><b>Preço de lançamento</b>Livro digital completo</div>
+          <div class="valor"><small>R$</small>19,90</div>
+        </div>
+        <a class="btn comprar-livro" href="#oferta">Quero ler agora <span class="seta">›</span></a>
+        <p class="nota-compra">Pague com Pix ou cartão e receba na hora, no seu e-mail.</p>
+      </div>
+      <ul class="selos">
+        <li><svg class="icone"><use href="#i-cadeado"/></svg>Pagamento seguro</li>
+        <li><svg class="icone"><use href="#i-pix"/></svg>Pix ou cartão</li>
+        <li><svg class="icone"><use href="#i-escudo"/></svg>7 dias de garantia</li>
+      </ul>
+    </div>
   </div>
 </header>
 
+<section class="passos">
+  <div class="wrap">
+    <h2>Como você recebe o livro</h2>
+    <ol>
+      <li><div><b>Escolha e pague</b>Pix ou cartão, numa página de pagamento segura.</div></li>
+      <li><div><b>Receba no seu e-mail</b>O link chega logo depois da compra. No Pix, é na hora.</div></li>
+      <li><div><b>Leia onde quiser</b>No celular, no tablet ou no computador. Se preferir, dá para imprimir.</div></li>
+    </ol>
+  </div>
+</section>
+
 <section class="historia">
   <div class="wrap">
-    <img src="img/autor-com-o-livro.jpg" width="900" height="1205" loading="lazy" alt="David Santos da Costa sorrindo e segurando o livro Deus na Tempestade.">
+    <figure>
+      <img src="img/autor-com-o-livro.jpg" width="900" height="1205" loading="lazy" alt="David Santos da Costa sorrindo e segurando o livro Deus na Tempestade.">
+      <figcaption>David Santos da Costa, 75 anos, com o livro</figcaption>
+    </figure>
     <div>
       <h2>"Quando o médico disse a palavra câncer, o chão sumiu."</h2>
       <p>Eu tive medo de morrer, de sentir dor, de deixar a minha família sozinha. Acreditava em Deus, mas vivia longe da igreja.</p>
@@ -183,9 +323,9 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
 
 <section class="trecho">
   <div class="wrap">
-    <h2 style="text-align:center">Leia um trecho</h2>
+    <h2 class="centro">Leia um trecho</h2>
     <div class="pagina">
-      <div class="cap sans">CAPÍTULO 3</div>
+      <div class="cap">CAPÍTULO 3</div>
       <h3>A palavra que ninguém quer ouvir</h3>
       <p>Naquela noite não dormi. Lá pelas três da manhã levantei, fui até a cozinha e sentei no escuro. Pela primeira vez na vida, tive medo de verdade. Medo de sentir dor, de dar trabalho, de deixar a minha esposa sozinha. Medo de chegar diante de Deus sem ter vivido perto dEle.</p>
       <p>Ali, no escuro da cozinha, fiz uma oração que não tinha nada de bonita. Eu só disse: "Deus, eu estou com medo." E chorei como não chorava desde menino.</p>
@@ -193,48 +333,61 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
       <p>Naquela madrugada entendi que Deus já tinha começado a responder a minha oração. Ele respondeu com uma xícara de café e uma mão segurando a minha.</p>
       <p class="continua">A história continua no livro.</p>
     </div>
+    <div class="cta-meio">
+      <a class="btn comprar-livro" href="#oferta">Ler a história completa <span class="seta">›</span></a>
+      <p class="nota">R$ 19,90 · Pix ou cartão · chega no seu e-mail na hora</p>
+    </div>
   </div>
 </section>
 
 <section class="versos" id="versiculos">
   <div class="wrap">
-    <h2>Promessas para as noites longas</h2>
+    <h2 class="centro">Promessas para as noites longas</h2>
     <p class="intro">Estas são algumas das passagens da Bíblia que eu lia de madrugada, antes dos exames e nas salas de espera. Talvez uma delas seja para você hoje.</p>
 
     <div class="hoje" aria-live="polite">
       <div class="kicker" style="margin-bottom:14px">Uma palavra para hoje</div>
       <blockquote id="verso-hoje">"Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus; eu te esforço, e te ajudo, e te sustento com a destra da minha justiça."</blockquote>
       <cite id="ref-hoje">ISAÍAS 41:10</cite>
-      <button type="button" id="outra" class="sans">Receber outra palavra</button>
+      <button type="button" id="outra">Receber outra palavra</button>
     </div>
 
     <div class="grade">
-      <div class="card"><div class="quando sans">Quando o medo apertar</div><p>"Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus."</p><cite>ISAÍAS 41:10</cite></div>
-      <div class="card"><div class="quando sans">Quando o mar estiver bravo</div><p>"E ele, despertando, repreendeu o vento e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança."</p><cite>MARCOS 4:39</cite></div>
-      <div class="card"><div class="quando sans">Quando a ansiedade não deixar dormir</div><p>"E a paz de Deus, que excede todo o entendimento, guardará o vosso coração e os vossos sentimentos em Cristo Jesus."</p><cite>FILIPENSES 4:7</cite></div>
-      <div class="card"><div class="quando sans">Quando passar pelo vale</div><p>"Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo."</p><cite>SALMO 23:4</cite></div>
-      <div class="card"><div class="quando sans">Quando faltar força</div><p>"Mas os que esperam no Senhor renovarão as suas forças e subirão com asas como águias."</p><cite>ISAÍAS 40:31</cite></div>
-      <div class="card"><div class="quando sans">Quando a noite for longa</div><p>"O choro pode durar uma noite, mas a alegria vem pela manhã."</p><cite>SALMO 30:5</cite></div>
-      <div class="card"><div class="quando sans">Quando atravessar as águas</div><p>"Quando passares pelas águas, estarei contigo, e, quando pelos rios, eles não te submergirão."</p><cite>ISAÍAS 43:2</cite></div>
-      <div class="card"><div class="quando sans">Quando estiver cansado</div><p>"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei."</p><cite>MATEUS 11:28</cite></div>
-      <div class="card"><div class="quando sans">Quando se sentir sozinho</div><p>"Deixo-vos a paz, a minha paz vos dou. Não se turbe o vosso coração, nem se atemorize."</p><cite>JOÃO 14:27</cite></div>
+      <div class="card"><div class="quando">Quando o mar estiver bravo</div><p>"E ele, despertando, repreendeu o vento e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança."</p><cite>MARCOS 4:39</cite></div>
+      <div class="card"><div class="quando">Quando a ansiedade não deixar dormir</div><p>"E a paz de Deus, que excede todo o entendimento, guardará o vosso coração e os vossos sentimentos em Cristo Jesus."</p><cite>FILIPENSES 4:7</cite></div>
+      <div class="card"><div class="quando">Quando passar pelo vale</div><p>"Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo."</p><cite>SALMO 23:4</cite></div>
+      <div class="card"><div class="quando">Quando faltar força</div><p>"Mas os que esperam no Senhor renovarão as suas forças e subirão com asas como águias."</p><cite>ISAÍAS 40:31</cite></div>
+      <div class="card"><div class="quando">Quando a noite for longa</div><p>"O choro pode durar uma noite, mas a alegria vem pela manhã."</p><cite>SALMO 30:5</cite></div>
+      <div class="card"><div class="quando">Quando estiver cansado</div><p>"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei."</p><cite>MATEUS 11:28</cite></div>
     </div>
   </div>
 </section>
 
 <section class="dentro">
   <div class="wrap">
-    <h2>O que você vai encontrar no livro</h2>
-    <ul>
-      <li>A história completa, do primeiro sintoma até a bonança</li>
-      <li>O medo, a revolta e as perguntas que fiz a Deus</li>
-      <li>A igreja que me levou ao hospital, trouxe sopa e orou quando eu não conseguia</li>
-      <li>A cirurgia e a quimioterapia contadas com sinceridade</li>
-      <li>O reencontro com Deus e com a minha família</li>
-      <li>As passagens da Bíblia que dão paz nas noites longas</li>
-      <li>Conselhos para quem está doente, para a família e para a igreja</li>
-      <li>Uma carta para os meus netos e uma oração para você</li>
-    </ul>
+    <div>
+      <div class="kicker escuro">Livro digital · 39 páginas</div>
+      <h2 style="margin-top:8px">O que você vai encontrar no livro</h2>
+      <ul>
+        <li>A história completa, do primeiro sintoma até a bonança</li>
+        <li>O medo, a revolta e as perguntas que fiz a Deus</li>
+        <li>A igreja que me levou ao hospital, trouxe sopa e orou quando eu não conseguia</li>
+        <li>A cirurgia e a quimioterapia contadas com sinceridade</li>
+        <li>O reencontro com Deus e com a minha família</li>
+        <li>As passagens da Bíblia que dão paz nas noites longas</li>
+        <li>Conselhos para quem está doente, para a família e para a igreja</li>
+        <li>Uma carta para os meus netos e uma oração para você</li>
+      </ul>
+    </div>
+    <div>
+      <div class="celular" aria-hidden="true">
+        <div class="tela">
+          <div class="barra-pdf"><span>Deus-na-Tempestade.pdf</span><span>1/39</span></div>
+          <img src="img/capa.jpg" width="800" height="1200" loading="lazy" alt="">
+        </div>
+      </div>
+      <p class="info-livro">Abre no celular como uma foto do WhatsApp.</p>
+    </div>
   </div>
 </section>
 
@@ -242,18 +395,19 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
   <div class="wrap">
     <img src="img/autor.jpg" width="420" height="420" loading="lazy" alt="Retrato de David Santos da Costa.">
     <div>
-      <div class="kicker" style="color:var(--ouro2)">Sobre o autor</div>
+      <div class="kicker escuro">Sobre o autor</div>
       <h2 style="margin:8px 0 14px">David Santos da Costa</h2>
+      <p class="local">Tucuruí, Pará</p>
       <p>Tem 75 anos. Em Tucuruí, no Pará, enfrentou um câncer no intestino e, durante o tratamento, encontrou na igreja uma família na fé. Hoje dedica o seu tempo à família, à igreja e a visitar quem está passando pela mesma tempestade.</p>
     </div>
   </div>
 </section>
 
-<section class="volume2" style="background:#fff">
+<section class="volume2">
   <div class="wrap">
-    <img src="img/capa-volume2.jpg" width="800" height="1200" loading="lazy" alt="Capa do livro Ninguém Atravessa Sozinho, volume 2: Jesus no barco com os discípulos.">
+    <div class="capa3d"><img src="img/capa-volume2.jpg" width="800" height="1200" loading="lazy" alt="Capa do livro Ninguém Atravessa Sozinho, volume 2: Jesus no barco com os discípulos."></div>
     <div>
-      <div class="kicker" style="color:var(--ouro2)">Volume 2</div>
+      <div class="kicker escuro">Volume 2 · 24 páginas</div>
       <h2 style="margin:8px 0 14px">Ninguém Atravessa Sozinho</h2>
       <p>No primeiro livro eu conto a minha tempestade. Neste, conto quem estava no barco comigo: a igreja.</p>
       <ul>
@@ -271,25 +425,30 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
 <section class="oferta" id="oferta">
   <div class="wrap">
     <h2>Escolha a sua opção</h2>
+    <p class="intro">Preço de lançamento. Você recebe na hora, no seu e-mail.</p>
     <div class="planos">
-      <div class="caixa plano">
+      <div class="plano">
         <div class="capas"><img src="img/capa.jpg" width="800" height="1200" loading="lazy" alt=""></div>
-        <div class="kicker" style="color:#9a7a3c">Livro digital</div>
+        <div class="kicker escuro">Livro digital</div>
         <h3>Deus na Tempestade</h3>
-        <div class="preco">R$ 29,99</div>
+        <div class="formato">PDF · 39 páginas</div>
+        <div class="preco"><small>R$</small>19,90</div>
+        <div class="pagamento">Pix ou cartão</div>
         <ul>
           <li>A história completa, do diagnóstico à bonança</li>
           <li>As promessas da Bíblia para as noites longas</li>
           <li>Carta para os netos e oração final</li>
         </ul>
-        <a class="btn btn-sec comprar-livro" href="#oferta">Quero só o livro</a>
+        <a class="btn btn-claro comprar-livro" href="#oferta">Quero o livro</a>
       </div>
-      <div class="caixa plano destaque">
-        <div class="selo">Recomendado</div>
+      <div class="plano destaque">
+        <div class="selo">Mais completo</div>
         <div class="capas"><img src="img/capa.jpg" width="800" height="1200" loading="lazy" alt=""><img src="img/capa-volume2.jpg" width="800" height="1200" loading="lazy" alt=""></div>
-        <div class="kicker" style="color:#9a7a3c">Combo · 2 livros digitais</div>
+        <div class="kicker escuro">Combo · 2 livros digitais</div>
         <h3>Deus na Tempestade + Ninguém Atravessa Sozinho</h3>
-        <div class="preco">R$ 45,90</div>
+        <div class="formato">PDF · 39 + 24 páginas</div>
+        <div class="preco"><small>R$</small>29,90</div>
+        <div class="pagamento">Pix ou cartão</div>
         <ul>
           <li>Os dois livros completos</li>
           <li>O guia para a igreja cuidar de quem está doente</li>
@@ -299,7 +458,23 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
         <a class="btn comprar-combo" href="#oferta">Quero o combo</a>
       </div>
     </div>
-    <p class="nota-oferta sans">Pix ou cartão · Chega no seu e-mail logo depois da compra · Garantia de 7 dias: se não gostar, o dinheiro volta</p>
+    <div class="formas">
+      <span><svg class="icone"><use href="#i-pix"/></svg>Pix</span>
+      <span><svg class="icone"><use href="#i-cartao"/></svg>Cartão de crédito</span>
+      <span><svg class="icone"><use href="#i-cadeado"/></svg>Pagamento seguro pela Cakto</span>
+    </div>
+  </div>
+</section>
+
+<section class="garantia">
+  <div class="wrap">
+    <div class="caixa">
+      <div class="medalha"><b>7</b><span>dias</span></div>
+      <div>
+        <h3>Garantia de 7 dias</h3>
+        <p>Leia com calma. Se por qualquer motivo o livro não for para você, peça o reembolso em até 7 dias e o seu dinheiro volta inteiro.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -307,7 +482,9 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
   <div class="wrap">
     <h2>Perguntas frequentes</h2>
     <details><summary>Como eu recebo o livro?</summary><p>Logo depois que o pagamento é aprovado, chega no seu e-mail o link para baixar o PDF. No Pix, é na hora.</p></details>
+    <details><summary>É seguro comprar?</summary><p>Sim. O pagamento é feito na Cakto, uma plataforma brasileira de pagamentos de produtos digitais. Os dados do seu cartão ficam com ela, e o livro é enviado automaticamente para o seu e-mail.</p></details>
     <details><summary>Preciso entender de computador?</summary><p>Não. É só tocar no link do e-mail e o livro abre no celular, como uma foto do WhatsApp.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se o livro não for para você, peça o reembolso nesse prazo e o dinheiro volta inteiro.</p></details>
     <details><summary>O livro serve para quem não está doente?</summary><p>Sim. É uma história de fé para qualquer pessoa que esteja passando por um momento difícil, e também para igrejas e grupos de oração.</p></details>
     <details><summary>Qual a diferença entre o livro e o combo?</summary><p>O livro é <i>Deus na Tempestade</i>, a minha história. O combo traz também o volume 2, <i>Ninguém Atravessa Sozinho</i>, sobre a importância da igreja, com um guia para cuidar de quem está doente e trinta dias de versículos.</p></details>
     <details><summary>Posso dar de presente?</summary><p>Pode. Muita gente compra para um familiar ou um irmão da igreja que está em tratamento.</p></details>
@@ -315,22 +492,24 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
   </div>
 </section>
 
-<footer class="sans">
+<footer>
+  <p class="seguro"><svg class="icone"><use href="#i-cadeado"/></svg>Pagamento processado com segurança pela Cakto</p>
   <p><b>Deus na Tempestade</b> · © 2026 David Santos da Costa</p>
   <p>Edição independente da Família Santos da Costa</p>
   <p>Citações bíblicas: Almeida Revista e Corrigida.</p>
   <p>Este livro relata uma experiência pessoal de fé e não substitui orientação médica.</p>
 </footer>
 
-<div class="barra sans">
-  <div class="t"><b>Deus na Tempestade</b>a partir de R$ 29,99</div>
-  <a class="btn comprar" href="#oferta">Comprar</a>
+<div class="barra">
+  <img src="img/capa.jpg" width="800" height="1200" alt="">
+  <div class="t">Deus na Tempestade<b>R$ 19,90</b></div>
+  <a class="btn comprar-livro" href="#oferta">Comprar</a>
 </div>
 
 <script>
-  // Cole aqui os links de checkout da Cakto (ou Kiwify/Hotmart).
-  const LINK_LIVRO = "https://pay.cakto.com.br/5bmioys_1504123";   // Deus na Tempestade, R$ 29,99
-  const LINK_COMBO = "https://pay.cakto.com.br/prcpbrk_1504585";   // Combo com os dois livros, R$ 45,90
+  // Links de checkout da Cakto.
+  const LINK_LIVRO = "https://pay.cakto.com.br/5bmioys_1504123";   // Deus na Tempestade, R$ 19,90
+  const LINK_COMBO = "https://pay.cakto.com.br/prcpbrk_1504585";   // Combo com os dois livros, R$ 29,90
 
   function ligar(seletor, link, valor, nome) {
     if (!link) return;
@@ -341,8 +520,8 @@ fbq('track', 'ViewContent', { content_name: 'Deus na Tempestade', value: 29.99, 
       });
     });
   }
-  ligar(".comprar-livro", LINK_LIVRO, 29.99, "Deus na Tempestade");
-  ligar(".comprar-combo", LINK_COMBO, 45.90, "Combo Deus na Tempestade");
+  ligar(".comprar-livro", LINK_LIVRO, 19.90, "Deus na Tempestade");
+  ligar(".comprar-combo", LINK_COMBO, 29.90, "Combo Deus na Tempestade");
 
   const versos = [
     ["Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus; eu te esforço, e te ajudo, e te sustento com a destra da minha justiça.", "ISAÍAS 41:10"],

@@ -7,7 +7,7 @@
 <title>Obrigado! · Deus na Tempestade</title>
 <meta name="theme-color" content="#07101b">
 <!-- Pixel da Meta "Livro Deus na Tempestade" (o mesmo da página de vendas). A Cakto manda o comprador para cá depois do
-     pagamento: aqui conta a compra (Purchase), uma vez por aba. Com ?combo=1 (combo ou volume 2) vale 45,90; sem, 29,99.
+     pagamento: aqui conta a compra (Purchase), uma vez por aba. Com ?combo=1 (combo ou volume 2) vale 29,90; sem, 19,90.
      Se um dia o pixel for ligado dentro da Cakto, tire o Purchase daqui para não contar duas vezes. -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -16,7 +16,7 @@ fbq('track', 'PageView');
 (function () {
   var combo = new URLSearchParams(location.search).has('combo');
   try { if (sessionStorage.getItem('dnt-compra')) return; sessionStorage.setItem('dnt-compra', '1'); } catch (e) {}
-  fbq('track', 'Purchase', { value: combo ? 45.90 : 29.99, currency: 'BRL', content_name: combo ? 'Combo Deus na Tempestade' : 'Deus na Tempestade' });
+  fbq('track', 'Purchase', { value: combo ? 29.90 : 19.90, currency: 'BRL', content_name: combo ? 'Combo Deus na Tempestade' : 'Deus na Tempestade' });
 })();
 </script>
 <style>
@@ -86,7 +86,7 @@ fbq('track', 'PageView');
         <div class="kicker">Comprou só o primeiro livro?</div>
         <h2>Complete com o volume 2: Ninguém Atravessa Sozinho</h2>
         <p>A importância da igreja na tempestade, o guia para cuidar de quem está doente e trinta dias de promessas da Bíblia.</p>
-        <div class="preco">R$ 15,91</div>
+        <div class="preco">R$ 10,00</div>
         <a class="btn" id="link-volume2" href="../#oferta">Quero o volume 2</a>
       </div>
     </div>
@@ -107,7 +107,7 @@ fbq('track', 'PageView');
 </footer>
 
 <script>
-  // Link de checkout do volume 2 sozinho (R$ 15,91), para quem comprou só o primeiro livro.
+  // Link de checkout do volume 2 sozinho (R$ 10,00), para quem comprou só o primeiro livro.
   const LINK_VOLUME2 = "https://pay.cakto.com.br/7jspuqj_1504153";
   if (LINK_VOLUME2) document.getElementById("link-volume2").href = LINK_VOLUME2;
 
